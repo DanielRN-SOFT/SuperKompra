@@ -1,7 +1,16 @@
+import { Row, Col, Container } from "react-bootstrap";
 const Footer = () => {
+    const year = new Date().getFullYear()
   return (
     <>
-      <div>Footer</div>
+     <footer>
+        <Container>
+            <Row>
+                <Col>SuperKompra</Col>
+                <Col>&copy; {year}</Col>
+            </Row>
+        </Container>
+     </footer>
     </>
   );
 };
