@@ -13,7 +13,7 @@ const Header = () => {
       <Navbar collapseOnSelect expand="md" bg="dark" data-bs-theme="dark">
         <Container>
           <Navbar.Brand href="#home">
-            <img src={logo} className="w-25 h-25" alt="Logo de SuperKompra" />
+            <img src={logo} alt="Logo de SuperKompra" />
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">

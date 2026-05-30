@@ -1,10 +1,24 @@
+import { Row, Col } from "react-bootstrap";
+import products from "../products";
+import Producto from "./Producto";
 const Home = () => {
   return (
-   <>
-   <div>Home</div>
-  
-   </>
-  )
-}
+    <>
+      <div className="text-center p-5">
+        <h1>Ultimos Productos</h1>
+      </div>
 
-export default Home
+      <Row className="justify-content-center aling-items-center">
+        {products.map((product) => {
+          return (
+            <Col className="" key={product._id} sm="12" md="6" lg="4" xl="3">
+              <Producto product={product} />
+            </Col>
+          );
+        })}
+      </Row>
+    </>
+  );
+};
+
+export default Home;

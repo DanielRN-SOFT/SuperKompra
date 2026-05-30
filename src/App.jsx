@@ -8,9 +8,10 @@ const App = () => {
   return (
     <>
       <Header />
-    <main>
-      Contenido principal
-    </main>
+      <main>
+        <Home />
+      </main>
+
       <Footer />
     </>
   );
