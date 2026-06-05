@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { Row, Col, Image, ListGroup, Card, Button } from "react-bootstrap";
 import products from "../products";
+import Rating from "./Rating";
 
 const ProductoDetalle = () => {
   const { id: productoId } = useParams();
@@ -39,6 +40,14 @@ const ProductoDetalle = () => {
                 <Col>Status:</Col>
                 <Col>
                   {product.countInStock > 0 ? "En Bodega" : "No hay existencia"}
+                </Col>
+              </Row>
+            </ListGroup.Item>
+
+            <ListGroup.Item>
+              <Row>
+                <Col className="rating">
+                  <Rating value={product.rating} text={product.numReviews} />
                 </Col>
               </Row>
             </ListGroup.Item>
