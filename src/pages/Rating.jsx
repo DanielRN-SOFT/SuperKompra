@@ -4,9 +4,9 @@ const Rating = ({ value, text }) => {
     <>
       <span>
         {value >= 1 ? (
-          <FaStar />
+          <FaStar className="text-primary" />
         ) : value >= 0.5 ? (
-          <FaStarHalf />
+          <FaStarHalf className="text-primary" />
         ) : (
           <FaRegStar />
         )}
@@ -14,9 +14,9 @@ const Rating = ({ value, text }) => {
 
       <span>
         {value >= 2 ? (
-          <FaStar />
+          <FaStar className="text-primary" />
         ) : value >= 1.5 ? (
-          <FaStarHalf />
+          <FaStarHalf className="text-primary" />
         ) : (
           <FaRegStar />
         )}
@@ -24,9 +24,9 @@ const Rating = ({ value, text }) => {
 
       <span>
         {value >= 3 ? (
-          <FaStar />
+          <FaStar className="text-primary" />
         ) : value >= 2.5 ? (
-          <FaStarHalf />
+          <FaStarHalf className="text-primary" />
         ) : (
           <FaRegStar />
         )}
@@ -34,9 +34,9 @@ const Rating = ({ value, text }) => {
 
       <span>
         {value >= 4 ? (
-          <FaStar />
+          <FaStar className="text-primary" />
         ) : value >= 3.5 ? (
-          <FaStarHalf />
+          <FaStarHalf className="text-primary" />
         ) : (
           <FaRegStar />
         )}
@@ -44,14 +44,14 @@ const Rating = ({ value, text }) => {
 
       <span>
         {value >= 5 ? (
-          <FaStar />
+          <FaStar className="text-primary" />
         ) : value >= 4.5 ? (
-          <FaStarHalf />
+          <FaStarHalf className="text-primary" />
         ) : (
           <FaRegStar />
         )}
       </span>
-      <span className="mx-2">{text} Revisiones</span>
+      <div class="badge badge-primary mx-2">{text} Revisiones</div>
     </>
   );
 };

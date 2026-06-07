@@ -1,5 +1,4 @@
 import viteLogo from "./assets/vite.svg";
-import { Container } from "react-bootstrap";
 import { Outlet } from "react-router-dom";
 import "./App.css";
 import Home from "./pages/Home";
@@ -11,10 +10,8 @@ const App = () => {
     <>
       <Header />
 
-      <main className="p-5">
-        <Container>
-          <Outlet />
-        </Container>
+      <main className="bg-base-300">
+        <Outlet />
       </main>
 
       <Footer />

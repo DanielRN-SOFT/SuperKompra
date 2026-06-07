@@ -1,20 +1,32 @@
-import { Card } from "react-bootstrap";
 import { Link } from "react-router-dom";
+import { FaEye } from "react-icons/fa";
+import { AiFillProduct } from "react-icons/ai";
 
 const Producto = ({ product }) => {
+  console.log(product);
   return (
-    <Card className="my-3 p-3 rounded">
-      <Link to={`/producto/${product._id}`}>
-        <Card.Img className="cursor-pointer" src={product.image}></Card.Img>
-      </Link>
+    <div className="card bg-base-100 w-96 shadow-sm">
+      <figure>
+        <Link to={`/producto/${product._id}`}>
+          <img className="cursor-pointer" src={product.image} alt="Shoes" />
+        </Link>
+      </figure>
+      <div className="card-body">
+        <h2 className="card-title">
+          <AiFillProduct className="inline" />
+          {product.name}{" "}
+          <div className="badge badge-secondary">${product.price}</div>
+        </h2>
+        <p>{product.description}</p>
 
-      <Card.Body>
-        <Card.Text>{product.name}</Card.Text>
-        <Card.Text className="fs-2">
-          <strong>${product.price}</strong>
-        </Card.Text>
-      </Card.Body>
-    </Card>
+        <div className="card-actions mt-1">
+          <Link to={`/producto/${product._id}`} className="btn btn-primary">
+            <FaEye className="inline mx-1" />
+            Ver detalle
+          </Link>
+        </div>
+      </div>
+    </div>
   );
 };
 
